@@ -2,6 +2,10 @@
 
 # Laravel Rust Page Visits
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-page-visits?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-page-visits/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-page-visits/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-page-visits/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-page-visits?style=flat-square)](LICENSE.md)
+
 Page-view tracking for [Laravel for Rust](https://laravel.com/rust). For every `GET` on your `web` routes it stores:
 
 - device, browser and OS (with versions)
