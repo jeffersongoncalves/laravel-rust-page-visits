@@ -762,8 +762,7 @@ impl ServiceProvider for PageVisitsServiceProvider {
 
     fn register(&self, app: &mut Registrar) {
         let config = app.config().section::<PageVisitsConfig>().clone();
-        app.migrations()
-            .add(laravel::db::migrations!("database/migrations"));
+        app.migrations().add(migrations());
         app.commands().add::<AggregateAndPruneCommand>();
         if let Some(at) = &config.schedule_at {
             app.schedule()
@@ -779,3 +778,5 @@ impl ServiceProvider for PageVisitsServiceProvider {
         }
     }
 }
+
+laravel::db::migrations!(fn migrations = "database/migrations");
