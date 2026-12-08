@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-page-visits"
+name = "jeffersongoncalves-laravel-rust-page-visits"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -8,11 +8,14 @@ license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-page-visits"
 keywords = ["laravel", "analytics", "page-views", "tracking"]
 
+[lib]
+name = "laravel_rust_page_visits"
+
 [dependencies]
 form_urlencoded = "1"
 hex = "0.4.3"
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
-laravel-rust-visitor-fingerprint = { version = "0.2", git = "https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint" }
+jeffersongoncalves-laravel-rust-visitor-fingerprint = { version = "0.2", git = "https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint" }
 sha2 = "0.11.3"
 
 [dev-dependencies]

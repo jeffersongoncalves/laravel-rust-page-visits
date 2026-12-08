@@ -25,8 +25,8 @@ Rust port of [jeffersongoncalves/laravel-page-visits](https://github.com/jeffers
 
 ```toml
 [dependencies]
-laravel-rust-page-visits = "0.2"
-laravel-rust-visitor-fingerprint = "0.2"
+jeffersongoncalves-laravel-rust-page-visits = "0.2"
+jeffersongoncalves-laravel-rust-visitor-fingerprint = "0.2"
 ```
 
 ```rust
