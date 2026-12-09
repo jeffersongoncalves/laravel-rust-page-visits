@@ -1434,6 +1434,30 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
 
 [[package]]
+name = "jeffersongoncalves-laravel-rust-page-visits"
+version = "0.2.0"
+dependencies = [
+ "form_urlencoded",
+ "hex",
+ "jeffersongoncalves-laravel-rust-visitor-fingerprint",
+ "laravel-rust",
+ "sha2",
+ "tokio",
+]
+
+[[package]]
+name = "jeffersongoncalves-laravel-rust-visitor-fingerprint"
+version = "0.2.0"
+source = "git+https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint#d1206de6e788d1e82a385a67a965a39b5831c1d1"
+dependencies = [
+ "hex",
+ "laravel-rust",
+ "regex",
+ "serde_json",
+ "sha2",
+]
+
+[[package]]
 name = "jiff"
 version = "0.2.46"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2016,18 +2040,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "laravel-rust-page-visits"
-version = "0.2.0"
-dependencies = [
- "form_urlencoded",
- "hex",
- "laravel-rust",
- "laravel-rust-visitor-fingerprint",
- "sha2",
- "tokio",
-]
-
-[[package]]
 name = "laravel-rust-queue"
 version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2148,18 +2160,6 @@ dependencies = [
  "quote",
  "regex",
  "syn 2.0.119",
-]
-
-[[package]]
-name = "laravel-rust-visitor-fingerprint"
-version = "0.2.0"
-source = "git+https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint#4cc36841cc47b16075b0ca50e2f2563910f66749"
-dependencies = [
- "hex",
- "laravel-rust",
- "regex",
- "serde_json",
- "sha2",
 ]
 
 [[package]]
