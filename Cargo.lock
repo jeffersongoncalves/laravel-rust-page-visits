@@ -1448,7 +1448,7 @@ dependencies = [
 [[package]]
 name = "jeffersongoncalves-laravel-rust-visitor-fingerprint"
 version = "0.2.0"
-source = "git+https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint#d1206de6e788d1e82a385a67a965a39b5831c1d1"
+source = "git+https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint#39ea531de447d2aadb9503eb77f986cb6346e7e5"
 dependencies = [
  "hex",
  "laravel-rust",
